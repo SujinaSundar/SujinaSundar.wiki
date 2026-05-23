@@ -12,6 +12,8 @@ FastAPI
 Git & GitHub
 SQL
 Data Structures & Algorithms
+
+
 📚 Currently Learning
 BERT & GPT models
 Model Optimization & Deployment
@@ -23,6 +25,7 @@ Resume Analyzer
 Machine Learning APIs using FastAPI
 Data Analysis Projects
 NLP-based Applications
+
 🌱 Interests
 Artificial Intelligence
 Data Science
